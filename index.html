@@ -10,12 +10,22 @@
     </script>
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ashaen Manuel | Software Developer</title>
-    <link rel="stylesheet" href="styles/style.css">
+    <meta name="description" content="Ashaen Manuel is a software developer in Melbourne and the co-founder and technical lead of Playka, a sports booking marketplace for Sri Lanka.">
+    <meta name="theme-color" content="#e9e9e6">
+    <link rel="canonical" href="https://ashaenm.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ashaenm.github.io/">
+    <meta property="og:title" content="Ashaen Manuel | Software Developer">
+    <meta property="og:description" content="Co-founder and technical lead of Playka. I build apps, websites and the odd quantum chess game.">
+    <meta property="og:image" content="https://ashaenm.github.io/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400..700&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-GMYCE7BLT2"></script>
     <script>
     window.dataLayer = window.dataLayer || [];
@@ -30,161 +40,95 @@
             height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <!-- Navigation -->
-    <nav class="nav" id="nav">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">
-                <span class="logo-text">AM</span>
-                <span class="logo-dot"></span>
-            </a>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="nav-toggle" id="nav-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-background">
-            <div class="grid-overlay"></div>
-            <div class="gradient-orb orb-1"></div>
-            <div class="gradient-orb orb-2"></div>
-        </div>
-        <div class="hero-content">
+    <!-- Knight for the Quantum Chess board -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="knight" viewBox="0 0 100 100">
+            <path d="M24 90v-9h54v9zM30 77c0-15 17-20 19-33-6 5-13 5-17 10-3 5-11 5-14-1-2-5 2-10 5-15 2-8 6-14 13-18l-2-12 12 7c20 0 33 20 30 62z"/>
+            <circle cx="39" cy="31" r="3" class="cut"/>
+        </symbol>
+    </svg>
+
+    <header class="nav">
+        <a class="logo" href="#home" aria-label="Ashaen Manuel, back to top"><b aria-hidden="true">AM</b><span>Ashaen Manuel</span></a>
+        <nav aria-label="Main">
+            <a href="#playka">Playka</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="home">
             <div class="hero-text">
-                <div class="hero-greeting">
-                    <span class="typing-indicator"></span>
-                    <span class="greeting-text">Hello, I'm</span>
-                </div>
-                <h1 class="hero-name">
-                    <span class="name-line">Ashaen</span>
-                    <span class="name-line">Manuel</span>
-                </h1>
-                <p class="hero-title" id="hero-title">Aspiring Game Developer</p>
-                <p class="hero-bio" id="hero-bio">Loading...</p>
-                <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
-                    <a href="#projects" class="btn btn-secondary">View Work</a>
-                </div>
-                <div class="hero-social" id="hero-social">
-                    <!-- Social links loaded from data.json -->
-                </div>
+                <h1>Ashaen Manuel</h1>
+                <p class="lead">Software developer in Melbourne. I co-founded <a href="#playka">Playka</a>, a sports booking marketplace for Sri Lanka, and lead how it's built.</p>
+                <p class="actions">
+                    <a class="btn" href="#projects">See my projects</a>
+                    <a class="btn ghost" href="mailto:ashaenmanuel41@gmail.com">Email me</a>
+                </p>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-line"></div>
-            <span>Scroll</span>
-        </div>
-    </section>
+            <div class="shots">
+                <img class="shot-web" src="assets/playka-web.webp" width="1600" height="831" alt="Playka website: Book your next session in minutes">
+                <img class="shot-app" src="assets/playka-app.webp" width="640" height="1182" alt="Playka on a phone: Find a coach or venue">
+            </div>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="section about-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-number">01</span>
-                <h2 class="section-title">About Me</h2>
-                <div class="section-line"></div>
+        <section class="playka" id="playka">
+            <div class="playka-text">
+                <h2>Playka: book a coach or venue in minutes</h2>
+                <p>In Sri Lanka, booking a cricket net or a swimming coach can mean waiting on WhatsApp replies. Playka lets players see who's free, pick a time and pay in one place.</p>
+                <p>I'm one of three co-founders and lead the technical side. We're preparing for launch.</p>
+                <p class="links"><a href="https://playka.lk/" target="_blank" rel="noopener">Visit playka.lk</a></p>
             </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="about-description" id="about-description">Loading...</p>
-                </div>
-                <div class="skills-container">
-                    <h3 class="skills-title">Skills & Technologies</h3>
-                    <div class="skills-grid" id="skills-grid">
-                        <!-- Skills loaded from data.json -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+            <dl>
+                <div><dt>One app, three roles</dt><dd>Players, coaches and venues share one React Native codebase across Android, iPhone and web.</dd></div>
+                <div><dt>Payments with a wallet</dt><dd>Players top up by card and pay from their balance. Refunds return there as credit.</dd></div>
+                <div><dt>Three languages</dt><dd>English, Sinhala and Tamil.</dd></div>
+                <div><dt>Built with</dt><dd>React Native, Expo, TypeScript, Supabase and PostgreSQL.</dd></div>
+            </dl>
+        </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section projects-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-number">02</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="projects-grid" id="projects-grid">
-                <!-- Projects loaded from data.json -->
-            </div>
-        </div>
-    </section>
+        <section class="projects" id="projects">
+            <h2>Projects</h2>
+            <div id="project-list"></div>
+            <h3 class="more-title">Smaller builds</h3>
+            <ul class="more" id="more-list"></ul>
+        </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section experience-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-number">03</span>
-                <h2 class="section-title">Experience</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="experience-timeline" id="experience-timeline">
-                <!-- Experience loaded from data.json -->
-            </div>
-        </div>
-    </section>
+        <section class="experience" id="experience">
+            <h2>Experience</h2>
+            <div id="experience-list"></div>
+        </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section education-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-number">04</span>
-                <h2 class="section-title">Education</h2>
-                <div class="section-line"></div>
+        <section class="about" id="about">
+            <div class="about-text">
+                <h2>About me</h2>
+                <p>I'm from Sri Lanka and studied computer science at Swinburne in Melbourne, where I also ran the chess club. I supported myself through the degree by working at a hotel.</p>
+                <p>I like software that fixes something real, such as a booking that takes a minute or an app that's easier to use with ADHD. I also like making games, and chess keeps turning up in those.</p>
             </div>
-            <div class="experience-timeline" id="education-timeline">
-                <!-- Education loaded from data.json -->
+            <div class="skills" id="skill-list"></div>
+            <div class="education" id="education">
+                <h2>Education and community</h2>
+                <ul id="education-list"></ul>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section contact-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-number">05</span>
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="contact-content">
-                <p class="contact-message">I'm always open to discussing new opportunities, interesting projects, or just having a chat about game development and technology.</p>
-                <div class="contact-links" id="contact-links">
-                    <!-- Contact links loaded from data.json -->
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Ashaen Manuel. Built with curiosity and code.</p>
-        </div>
+    <footer class="contact" id="contact">
+        <h2>Your move</h2>
+        <p>I'm open to software roles in Melbourne, and always happy to talk about Playka, games or a project you have in mind.</p>
+        <a class="mail" href="mailto:ashaenmanuel41@gmail.com">ashaenmanuel41@gmail.com</a>
+        <p class="links">
+            <a href="https://www.linkedin.com/in/ashaen-manuel-609b811a9/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/AshaenM" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.youtube.com/@AshaenManuel" target="_blank" rel="noopener">YouTube</a>
+        </p>
+        <small>&copy; 2026 Ashaen Manuel</small>
     </footer>
 
-    <!-- Project Modal -->
-    <div class="modal" id="project-modal">
-        <div class="modal-content">
-            <span class="modal-close">&times;</span>
-            <div class="modal-body" id="modal-body">
-                <!-- Project details loaded dynamically -->
-            </div>
-        </div>
-    </div>
-
-    <script src="./scripts/main.js"></script>
+    <script src="scripts/main.js"></script>
 </body>
 </html>

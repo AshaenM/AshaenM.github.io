@@ -1,144 +1,125 @@
 {
-  "personal": {
-    "name": "Ashaen Manuel",
-    "title": "Software Developer Focused on Real Solutions",
-    "bio": "Aspiring Software Developer passionate about Artificial Intelligence and Game Development, dedicated to creating technology that solves real-world challenges.",
-    "about": "My name is Ashaen Manuel, a 22-year-old software developer originally from Sri Lanka and currently based in Melbourne, Australia. I have a strong passion for programming and enjoy building a wide range of software, from simple websites to full-stack applications with database management and deployment. My interests also extend to mobile development, game development, and the integration of Artificial Intelligence and Machine Learning to analyse data and generate meaningful insights and predictions. I am driven by the idea that software can solve real-world problems and create meaningful impact. Inspired by innovators who built platforms to address real gaps in society, my long-term goal is to develop unique and impactful technology that pushes boundaries and introduces new ideas. I aspire to contribute to organizations that focus on solving real-world challenges through technology, while continuing to grow as a developer and work on solutions that make a lasting difference.",
-    "email": "ashaenmanuel41@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/ashaenmanuel/",
-    "github": "https://github.com/AshaenM",
-    "profileImage": "assets/me.png"
-  },
-  "skills": [
-    { "name": "Python", "category": "Programming Languages", "level": "Advanced" },
-    { "name": "PHP", "category": "Programming Languages", "level": "Advanced" },
-    { "name": "JavaScript", "category": "Programming Languages", "level": "Advanced" },
-    { "name": "TypeScript", "category": "Programming Languages", "level": "Intermediate" },
-    { "name": "C#", "category": "Programming Languages", "level": "Intermediate" },
-    { "name": "Kotlin", "category": "Programming Languages", "level": "Intermediate" },
-    { "name": "C++", "category": "Programming Languages", "level": "Intermediate" },
-
-    { "name": "MySQL", "category": "Databases", "level": "Advanced" },
-    { "name": "PostgreSQL", "category": "Databases", "level": "Intermediate" },
-
-    { "name": "HTML/CSS", "category": "Frontend Development", "level": "Advanced" },
-    { "name": "React", "category": "Frontend Frameworks", "level": "Intermediate" },
-    { "name": "Vue.js", "category": "Frontend Frameworks", "level": "Intermediate" },
-    { "name": "Bootstrap", "category": "CSS Frameworks", "level": "Intermediate" },
-
-    { "name": "Node.js", "category": "Backend Runtime", "level": "Intermediate" },
-    { "name": "Django", "category": "Backend Frameworks", "level": "Intermediate" },
-    { "name": "FastAPI", "category": "Backend Frameworks", "level": "Intermediate" },
-    { "name": "Flask", "category": "Backend Frameworks", "level": "Intermediate" },
-
-    { "name": "AI Algorithms", "category": "Artificial Intelligence", "level": "Advanced" },
-
-    { "name": "Docker", "category": "DevOps", "level": "Intermediate" },
-
-    { "name": "Git", "category": "Version Control", "level": "Advanced" }
-  ],
   "projects": [
     {
-      "id": 1,
       "title": "Quantum Chess",
-      "description": "A unique chess game incorporating quantum mechanics, allowing pieces to exist in superposition and collapse based on player actions.",
-      "image": "assets/qc.png",
-      "technologies": ["Python", "Pygame", "Game Design"],
-      "github": "https://github.com/AshaenM/Quantum-Chess",
-      "category": "Game Development",
-      "highlights": [
-        "Developed quantum measurement techniques to manage piece states",
-        "Evaluated multiple quantum measurement strategies for optimal gameplay",
-        "Showcased expertise in Python and Pygame"
+      "summary": "A two-player chess variant where a piece can sit on up to four squares at once. Measure it, and you find out which square it was really on.",
+      "points": [
+        "Superpose, merge and measure pieces on top of the normal rules of chess",
+        "Compared several measurement strategies to see how each one plays",
+        "Wrote custom logging to trace inconsistent piece states back to their cause"
+      ],
+      "tech": ["Python", "Pygame"],
+      "playable": true,
+      "links": [
+        { "label": "Watch the demo", "url": "https://youtu.be/XIQ7cE-Qbr0" },
+        { "label": "Source", "url": "https://github.com/AshaenM/Quantum-Chess" }
       ]
     },
     {
-      "id": 2,
+      "title": "TalentHaven",
+      "summary": "A recruitment site with separate portals for recruiters and applicants. Recruiters post jobs and decide on applications; applicants search, shortlist, apply and track progress.",
+      "tech": ["Vue 3", "Pinia", "PHP", "Bootstrap"],
+      "image": "assets/talenthaven.webp",
+      "alt": "TalentHaven home page",
+      "links": [
+        { "label": "Live site", "url": "https://job-posting-and-applying-web-app.vercel.app/" },
+        { "label": "Demo video", "url": "https://youtu.be/CavDsJqLZ1w" },
+        { "label": "Source", "url": "https://github.com/AshaenM/Job-Posting-and-Applying-Web-App" }
+      ]
+    },
+    {
       "title": "Melbourne Housing Price Predictor",
-      "description": "A user-friendly interface for exploring Melbourne housing data and predicting prices based on various inputs.",
-      "image": "assets/mhp.png",
-      "technologies": ["React", "FastAPI", "Data Analysis"],
-      "github": "https://github.com/AshaenM/Melbourne-Housing-Price-Predictor",
-      "category": "Web Application",
-      "highlights": [
-        "Designed intuitive interface for data exploration",
-        "Implemented predictive models for price analysis",
-        "Utilized React and FastAPI for seamless functionality"
+      "summary": "Explore Melbourne house prices by suburb, then get a price estimate from a support vector regression model. I trained the model and built the API and charts around it.",
+      "tech": ["React", "D3.js", "FastAPI", "scikit-learn"],
+      "image": "assets/melbourne-predictor.webp",
+      "alt": "Bar chart of Melbourne's ten most expensive suburbs in the price predictor",
+      "links": [
+        { "label": "Live site", "url": "https://melbourne-housing-price-predictor.vercel.app/" },
+        { "label": "Source", "url": "https://github.com/AshaenM/Melbourne-Housing-Price-Predictor" }
       ]
     },
     {
-      "id": 3,
-      "title": "Chess Puzzle Solving AI",
-      "description": "Four different AI systems capable of solving complex chess puzzles using advanced search algorithms.",
-      "image": "assets/cps.png",
-      "technologies": ["Python", "AI Algorithms", "Search Algorithms"],
-      "github": "https://github.com/AshaenM/Chess-Puzzle-Solver",
-      "category": "AI/ML",
-      "highlights": [
-        "Implemented Minimax, DFS, BFS, and Alpha-Beta Pruning",
-        "Designed AI to evaluate multiple move sequences",
-        "Showcased strong grasp of AI methodologies"
+      "title": "Chess Puzzle Solver",
+      "summary": "Load a checkmate puzzle, choose minimax, alpha-beta, depth-first or breadth-first search, and compare the winning line and the time each one takes to find it.",
+      "tech": ["Python", "Pygame", "python-chess"],
+      "image": "assets/chess-solver.webp",
+      "alt": "Chess Puzzle Solver showing a solved three-move checkmate",
+      "links": [
+        { "label": "Source", "url": "https://github.com/AshaenM/Chess-Puzzle-Solver" }
       ]
     }
+  ],
+  "moreProjects": [
+    { "title": "Exercise Tracking App", "summary": "Android app for logging workouts, with a seven-day statistics page", "tech": "Kotlin, Room", "url": "https://github.com/AshaenM/Exercise-Tracking-App" },
+    { "title": "My Friend System", "summary": "Small social network with accounts, friend lists and mutual friend counts", "tech": "PHP, MySQL", "url": "https://github.com/AshaenM/Friend-System" },
+    { "title": "Job Vacancy Posting System", "summary": "Post and search job vacancies, with validated forms and file storage", "tech": "PHP", "url": "https://github.com/AshaenM/Job-Posting-System" },
+    { "title": "Ad blocker for Chrome", "summary": "Browser extension with a pause switch. Private repository", "tech": "JavaScript" }
   ],
   "experience": [
     {
-      "id": 1,
-      "title": "UX Designer Intern",
+      "role": "Co-Founder and Technical Lead",
+      "company": "Playka",
+      "url": "https://playka.lk/",
+      "place": "Melbourne and Sri Lanka",
+      "dates": "Jul 2026 to present",
+      "points": [
+        "Co-founded a three-person sports technology startup, with two founders in Melbourne and one in Sri Lanka",
+        "Lead technical strategy and product development across the mobile apps and the web platform",
+        "Took the business from first idea to a registered Sri Lankan company within three months",
+        "Coordinate product decisions and delivery across two countries as we prepare to launch"
+      ]
+    },
+    {
+      "role": "Guest Service Agent and Night Auditor",
+      "company": "Sage Hotel Ringwood",
+      "place": "Melbourne",
+      "dates": "May 2023 to present",
+      "intro": "I started here in my first semester of university and worked my way up through the hotel. I've now worked across five departments.",
+      "steps": [
+        { "date": "May 2023", "role": "Room Attendant" },
+        { "date": "Jun 2026", "role": "Housekeeping Supervisor" },
+        { "date": "Sep 2026", "role": "Guest Service Agent" },
+        { "date": "Oct 2026", "role": "Night Auditor and F&B Attendant" }
+      ],
+      "points": [
+        "Run the hotel overnight as the only staff member on duty, from guest issues to end-of-day reporting",
+        "Audit transactions across every department, then find and fix the discrepancies",
+        "Supervise teams of 3 to 10 housekeepers, turning over up to 120 rooms a shift before check-in",
+        "Use Protel property-management software daily for check-ins, check-outs and live room status"
+      ]
+    },
+    {
+      "role": "UX Designer Intern",
       "company": "Focus Bear",
-      "location": "Melbourne, Australia",
-      "startDate": "July 2025",
-      "endDate": "October 2025",
-      "description": "Designed a focus-enhancement app targeting users with ADHD and similar attention challenges. Created low to high-fidelity wireframes and interactive prototypes in Figma, collaborating closely with the founder, supervisor, designers, and developers in an agile workflow. Iterated on designs based on user-centered feedback to improve engagement, usability, and focus support.",
-      "achievements": [
-        "Created wireframes and interactive prototypes in Figma for a focus-assist app targeting ADHD and attention-challenged users",
-        "Collaborated in an agile environment with founders, designers, and developers to iterate designs",
-        "Incorporated user-centered feedback to improve usability, accessibility, and engagement"
+      "place": "Melbourne",
+      "dates": "Jul 2025 to Oct 2025",
+      "points": [
+        "Designed a new mobile onboarding flow in Figma to fix a step where many new users were dropping off",
+        "Designed for neurodivergent users, putting clarity and accessibility first",
+        "Refined wireframes and prototypes with feedback from engineers and product stakeholders"
       ]
     },
     {
-      "id": 2,
-      "title": "IT Intern",
+      "role": "IT Intern",
       "company": "John Keells Holdings PLC",
-      "location": "Colombo, Sri Lanka",
-      "startDate": "December 2024",
-      "endDate": "February 2025",
-      "description": "Supported IT operations by maintaining systems, developing software prototypes, preparing technical documentation, and assisting with cloud deployment and web hosting on Azure. Applied DevSecOps principles, ensured GDPR and PDPA compliance, and collaborated with cross-functional teams to improve processes and enhance problem-solving and documentation skills.",
-      "achievements": [
-        "Developed sample software prototypes aligned with real-time business requirements, adhering to coding best practices and debugging techniques",
-        "Assisted in preparing technical documentation, including RFP and SRS documents, to support software development and business analysis",
-        "Gained hands-on experience in integrating DevSecOps principles into the software development lifecycle",
-        "Supported cloud deployment and web hosting on Azure, including server configuration and domain management",
-        "Evaluated IT processes to ensure compliance with GDPR and PDPA standards, strengthening data protection practices",
-        "Collaborated with cross-functional teams, improving communication, teamwork, and adaptability in a professional corporate environment"
-      ]
-    },
-    {
-      "id": 3,
-      "title": "Room Attendant",
-      "company": "Sage Hotels Ringwood",
-      "location": "Melbourne, Australia",
-      "startDate": "May 2023",
-      "endDate": "Present",
-      "description": "Employed as a Room Attendant since my first semester of my university degree, using this role as my primary paid position to support myself financially while I studied full-time. This role has strengthened essential professional skills including responsibility, reliability, attention to detail, adaptability, and time management in a fast-paced hospitality environment.",
-      "achievements": [
-        "Maintain high standards of cleanliness and presentation across guest rooms while adhering to strict hotel quality and hygiene standards",
-        "Develop strong time management skills by efficiently completing assigned tasks within tight schedules and daily operational targets",
-        "Demonstrate reliability and professionalism by consistently balancing full-time university studies with ongoing employment",
-        "Collaborate effectively with team members and supervisors to ensure smooth hotel operations and consistent service quality",
-        "Build attention to detail by ensuring guest rooms meet hotel standards and contribute to positive guest experiences",
-        "Adapt quickly to changing priorities and workloads in a fast-paced and dynamic work setting"
+      "place": "Colombo, Sri Lanka",
+      "dates": "Dec 2024 to Jan 2025",
+      "points": [
+        "Found and fixed faults in JavaScript, PHP and Bootstrap systems",
+        "Wrote a request for proposal process document and contributed to software requirements documents",
+        "Applied GDPR and PDPA data-protection principles and DevSecOps practices to IT processes"
       ]
     }
   ],
+  "skills": [
+    { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "PHP", "SQL", "Kotlin", "C#", "C++"] },
+    { "group": "Apps and web", "items": ["React Native", "Expo", "React", "Vue", "FastAPI", "Django", "Flask", "Node.js"] },
+    { "group": "Data and cloud", "items": ["Supabase", "PostgreSQL", "MySQL", "Docker", "Azure", "AWS", "Vercel"] },
+    { "group": "Tools", "items": ["Git", "Figma", "Jira", "Confluence", "Claude Code", "Linux"] }
+  ],
   "education": [
-    {
-      "id": 1,
-      "degree": "Bachelor of Computer Science",
-      "institution": "Swinburne University of Technology, Hawthorn",
-      "location": "Melbourne, Australia",
-      "year": "2023-2025",
-      "description": "Studied core computer science principles including software engineering, algorithms, data structures, and system design. Developed skills not only in building software but also in designing strong technical ideas, planning solutions before development, and deploying and maintaining applications in real-world environments. Academic projects involved full-stack web development, database systems, and modern programming practices. Completing this degree in Australia also strengthened my independence and adaptability, as I balanced university studies with work while managing day-to-day responsibilities such as living independently and supporting myself."
-    }
+    { "title": "Bachelor of Computer Science", "place": "Swinburne University of Technology", "dates": "2023 to 2025", "note": "GPA 3.5 out of 4.0" },
+    { "title": "IT Support Specialist career path", "place": "Cisco Networking Academy", "dates": "Since Sep 2026", "note": "Customer support and operating systems complete. Security and hardware in progress" },
+    { "title": "President, Swinburne Chess Club", "place": "Secretary in 2024, President in 2025", "dates": "2024 to 2025", "note": "Ran inter-university tournaments and weekly socials" }
   ]
 }
